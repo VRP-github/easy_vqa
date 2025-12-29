@@ -1,0 +1,13 @@
+gray
+yes
+rectangle
+blue
+teal
+no
+black
+yellow
+triangle
+green
+brown
+red
+circle
