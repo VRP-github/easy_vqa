@@ -1,5 +1,3 @@
-Sure, here's a Markdown file containing the PowerPoint slides with information about the task, dataset, code (CNN+BiLSTM), and results:
-
 # Visual Question Answering (VQA) using CNN+BiLSTM
 
 ## Task Introduction
@@ -170,5 +168,3 @@ The key benefits of this architecture are:
 2. Two-layer LSTM allows for hierarchical feature extraction
 3. Concatenating outputs from both LSTM layers preserves information at different levels of abstraction
 4. Combining with CNN features allows the model to consider both visual and textual information
-
-Would you like me to explain any specific part in more detail?
